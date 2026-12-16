@@ -1,4 +1,4 @@
-# 김동욱 · Dongwook Kim
+# Profile
 
 금융 데이터와 LLM으로 매일 스스로 돌아가는 리서치 자동화를 만드는 개발자입니다.
 Building research automation that runs every day on financial data and LLMs.
